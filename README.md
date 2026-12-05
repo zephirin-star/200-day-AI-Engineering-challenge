@@ -281,3 +281,22 @@ Today, I learned how to check whether the values in a dictionary are mathematica
 I also learned how to use `math.isclose()` to compare decimal numbers, prevent division-by-zero errors, and write better tests using expected results.
 
 This project helped me improve my understanding of Python functions, dictionaries, conditional statements, debugging, and data validation.
+# Day 17 — Data Quality Error Reporter
+
+## Purpose
+Today, I built a function called `report_quality_errors()` to detect and report errors in a data quality summary.
+
+## How It Works
+The function first checks whether the input is a dictionary. It then checks for missing keys, validates data types and numerical values, and verifies mathematical consistency. Instead of returning a Boolean value, it returns a list of descriptive error messages.
+
+## Inputs and Outputs
+- **Input:** A data quality summary dictionary.
+- **Output:** A list of detected errors or an empty list if the report is valid.
+
+## Testing
+I tested the function using valid reports, missing keys, invalid data types, negative values, Boolean values, NaN, positive infinity, and negative infinity. I also tested how the function handles division by zero and input preservation.
+
+## What I Learned
+I learned how to use the Python `math` module to validate numerical values and check mathematical consistency. I also learned how to accumulate descriptive error messages, use Boolean flags, and handle division by zero safely.
+
+This assignment helped me improve my debugging, testing, and data validation skills.
