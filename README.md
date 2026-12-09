@@ -300,3 +300,44 @@ I tested the function using valid reports, missing keys, invalid data types, neg
 I learned how to use the Python `math` module to validate numerical values and check mathematical consistency. I also learned how to accumulate descriptive error messages, use Boolean flags, and handle division by zero safely.
 
 This assignment helped me improve my debugging, testing, and data validation skills.
+# Day 18 – Structured Diagnostic Report
+
+## Purpose
+The purpose of the build_diagnostic_report() 
+function is to validate a data quality report, 
+identify potential errors, and return a 
+structured diagnostic dictionary.
+
+## Input
+The function accepts a dictionary containing:
+- total_records
+- cleaned_count
+- rejected_count
+- duplicate_count
+- quality_percentage
+
+## Output
+The function returns a diagnostic dictionary 
+containing:
+- status
+- is_valid
+- error_count
+- errors
+
+## Testing
+I tested the function using different valid 
+and invalid reports, including edge cases 
+such as NaN and infinity.
+
+I used assertions to automatically verify 
+the expected results.
+
+## What I Learned
+Today, I learned how to transform raw error 
+messages into a structured diagnostic report 
+that another software component can easily 
+interpret.
+
+I also learned the importance of consistent 
+data types, automated testing, object identity,
+and data isolation.
