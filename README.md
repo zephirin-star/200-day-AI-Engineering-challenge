@@ -375,3 +375,13 @@ I tested eight different scenarios, including:
 Today, I learned how to build a function that automatically monitors multiple data quality reports and identifies which reports are valid or invalid.
 
 I also strengthened my understanding of nested dictionaries, accumulators, function composition, input preservation, and the difference between object equality and object identity.
+## Day 20 — Quality Alert System
+
+Today, I built a Python function that evaluates data quality and generates alerts based on the success rate of each batch.
+
+I tested 21 different scenarios to verify that the function handles valid and invalid inputs correctly.
+
+Through this project, I improved my understanding of input validation, boundary testing, nested dictionaries, defensive programming, and debugging.
+
+All tests passed successfully.
+
