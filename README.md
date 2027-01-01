@@ -385,3 +385,41 @@ Through this project, I improved my understanding of input validation, boundary 
 
 All tests passed successfully.
 
+
+## Day 21 — Alert Summary Generator
+
+### What I Built
+
+Today, I built a function called `summarize_quality_alerts()`
+that receives a dictionary of data quality alerts, counts
+the number of alerts in each severity category, and returns
+a structured summary.
+
+The function also tracks the total number of batches and
+the number of alerts requiring action.
+
+### Testing
+
+I tested the function using 11 different scenarios to verify
+its accuracy, input validation, and reliability.
+
+I also performed integration testing by passing the output
+of `generate_quality_alert()` from Day 20 into
+`summarize_quality_alerts()` to verify that both functions
+work correctly together.
+
+### What I Learned
+
+Throughout this project, I practiced the following skills:
+
+- Accumulator patterns
+- Nested dictionary processing
+- `return` versus `continue`
+- Test isolation
+- Integration testing
+- Input preservation
+- Formatted output and indentation
+
+### Results
+
+All 11 test scenarios passed successfully.
